@@ -1,0 +1,6 @@
+{
+  "name": "Simple Chatbot",
+  "description": "An interactive code center and playground for a modular Python Chatbot featuring dual-layer logic: rule-based keyword matching and a classical TF-IDF machine learning intent classifier with a Flask web UI, conversational logging, and a CLI loop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
